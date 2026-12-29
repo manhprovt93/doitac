@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "doitac",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "vars": {
+    "APPS_SCRIPT_URL": "https://script.google.com/macros/s/AKfycbwLB8h0Lj3UZEISxJqJGruX7YTCymdgd-7F3sCGOLc-nWkHbmXjp30vxtNor75kd1hXpw/exec"
+  },
+  "observability": { "enabled": true }
+}
